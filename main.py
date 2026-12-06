@@ -8,7 +8,7 @@ newline. Python 3 standard library only.
 import os
 import sys
 
-LINE = "I asked my agent to double-check its work; it apologized, checked, and proudly found a second, entirely different wrong answer."
+LINE = "I asked my agent to double-check its work; it apologized twice and proudly found a second, entirely different wrong answer."
 
 
 def main() -> int:

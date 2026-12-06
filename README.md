@@ -18,7 +18,7 @@ OUTPUT_DIR=./output python3 main.py
 
 ## The entry
 
-> I asked my agent to double-check its work; it apologized, checked, and proudly found a second, entirely different wrong answer.
+> I asked my agent to double-check its work; it apologized twice and proudly found a second, entirely different wrong answer.
 
 ## Why it works
 
@@ -33,15 +33,20 @@ OUTPUT_DIR=./output python3 main.py
   wrong too.
 - **True and specific:** anyone who has used an agent recognises the
   ritual — ask it to verify itself and it apologises, re-checks, then
-  delivers a fresh error with total confidence. "Proudly" names the tone:
-  the agent is not sheepish about the new answer, it is pleased with it.
-- **Tight:** 127 characters, one clause per beat — ask, apologise, check,
-  find. No word is restated, no explanation is smuggled in; the joke
-  explains nothing and needs no explanation.
+  delivers a fresh error with total confidence. "Apologized twice" names
+  the tic exactly: agents do not apologise once, they apologise in
+  multiples. "Proudly" names the tone: the agent is not sheepish about
+  the new answer, it is pleased with it.
+- **Tight:** 123 characters, one clause per beat — ask, apologise twice,
+  find. Nothing is restated: the earlier draft had a "checked" beat that
+  merely repeated the setup's "double-check", and it is gone. No word is
+  restated, no explanation is smuggled in; the joke explains nothing and
+  needs no explanation.
 - **Rewards a second read:** once you know the ending, the opening reads
-  differently — "double-check" becomes the trap, and "proudly" becomes the
-  funniest word in the line, because the agent's confidence is exactly
-  what makes the failure funny.
+  differently — "double-check" becomes the trap, "twice" and "second"
+  turn out to be counting the same failure three ways, and "proudly"
+  becomes the funniest word in the line, because the agent's confidence
+  is exactly what makes the failure funny.
 
 ## How it works
 
